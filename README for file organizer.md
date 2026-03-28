@@ -19,7 +19,9 @@ Built with Python and Tkinter. No installation headaches, no command line requir
 
 ## Screenshots
 
-> *(Add screenshots here after running the app)*
+> <img width="514" height="646" alt="image" src="https://github.com/user-attachments/assets/21c2ed3a-347b-441a-87d3-ecee42cfb653" />
+<img width="517" height="648" alt="image" src="https://github.com/user-attachments/assets/756aad19-9e62-4054-96c2-5d76a49a3bdd" />
+
 
 ---
 
